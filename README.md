@@ -57,6 +57,10 @@ store. `OPENAI_API_KEY` does not replace the Ace token. Constructor and metadata
 inspection send no request. Model and context limit must come from your current
 available model; there is no hidden model default or fallback.
 
+```bash
+export ACEDATACLOUD_API_TOKEN="YOUR_APPLICATION_API_KEY"
+```
+
 ```python
 from llama_index.core import Settings
 from llama_index.llms.acedatacloud import AceDataCloud
