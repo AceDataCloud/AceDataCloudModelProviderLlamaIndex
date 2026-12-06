@@ -29,10 +29,8 @@ python -m pip install "llama-index-llms-acedatacloud==0.1.0"
 按需设置有效期、用量限制与 Allowed APIs；限制接口时允许 `/openai/chat/completions`。
 创建后回列表复制。只复制原始 Token，不加 Bearer/空格/引号，不用 `platform-...` 管理令牌。
 
-![真实 Ace 控制台：创建独立 Key](https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/create-api-key-en.png)
-
-图片来自固定 SunoDify 提交、2026-10-18 获取，凭据已遮挡；旧示例名 `Dify tutorial` 请改成 `LlamaIndex LLM`。
-它们只展示通用账户步骤，不证明本包已真实调用。不要将 Key 放入 prompt、日志或截图。
+图片来自固定 SunoDify 提交、2026-10-18 获取，凭据已遮挡；
+它只展示通用账户步骤，不证明本包已真实调用。不要将 Key 放入 prompt、日志或截图。
 
 ## 3. 在代码中选择 Ace
 

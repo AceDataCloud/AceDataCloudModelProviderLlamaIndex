@@ -43,11 +43,9 @@ integration pattern. No shared Ace SDK/MCP code is changed. No fallback model is
 4. Review **Expiration Time**, **Set Usage Limitation**, **Allowed APIs**. Allow
    `/openai/chat/completions` if restricting APIs; create and copy the key.
 
-![Real Ace console: create a dedicated key with optional restrictions](https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/create-api-key-en.png)
-
-Screenshots are real redacted Ace console images from the linked SunoDify commit,
-retrieved 2026-10-18. The old example name `Dify tutorial` is historical; enter
-`LlamaIndex LLM`. These are account setup screenshots, not LlamaIndex model calls.
+This is a redacted Ace console screenshot from the linked SunoDify commit,
+retrieved 2026-10-18. Enter
+`LlamaIndex LLM`. It shows account setup, not LlamaIndex model calls.
 
 Copy only the raw token, without `Bearer `, spaces or quotes. Do not use a
 `platform-...` management token. Keep it out of prompts, logs, screenshots and Git.
